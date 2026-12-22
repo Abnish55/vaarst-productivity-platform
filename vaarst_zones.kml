@@ -1,0 +1,366 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Vaarst – Four Construction Site Zones (10 m)</name>
+    <Style id="zone-D">
+      <LineStyle>
+        <color>ff00ffff</color>
+        <width>3</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>3600ffff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="zone-P">
+      <LineStyle>
+        <color>ff00ff00</color>
+        <width>3</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>3600ff00</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="zone-H">
+      <LineStyle>
+        <color>ff0000ff</color>
+        <width>3</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>360000ff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="zone-C">
+      <LineStyle>
+        <color>ffff0000</color>
+        <width>3</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>36ff0000</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Folder>
+      <name>Excavation – Volvo ECR235EL</name>
+      <Placemark>
+        <name>Excavation – Volvo ECR235EL</name>
+        <styleUrl>#zone-C</styleUrl>
+        <Polygon>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+10.057292,56.936602,0
+10.059202,56.936193,0
+10.059874,56.936118,0
+10.060029,56.936415,0
+10.059202,56.936620,0
+10.058770,56.936727,0
+10.058297,56.936776,0
+10.057507,56.936916,0
+10.057292,56.936602,0
+</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Folder>
+        <name>Coordinate points</name>
+        <visibility>0</visibility>
+        <Placemark>
+          <name>C1</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.057292,56.936602,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>C2</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.057507,56.936916,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>C3</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.058297,56.936776,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>C4</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.058770,56.936727,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>C5</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.059202,56.936620,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>C6</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.060029,56.936415,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>C7</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.059874,56.936118,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>C8</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.059202,56.936193,0</coordinates>
+          </Point>
+        </Placemark>
+      </Folder>
+    </Folder>
+    <Folder>
+      <name>Hauling – Hydrema 912FS</name>
+      <Placemark>
+        <name>Hauling – Hydrema 912FS</name>
+        <styleUrl>#zone-H</styleUrl>
+        <Polygon>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+10.057507,56.936916,0
+10.057090,56.937178,0
+10.056989,56.936734,0
+10.057120,56.936692,0
+10.056655,56.935886,0
+10.057647,56.935672,0
+10.059874,56.936118,0
+10.059202,56.936193,0
+10.057717,56.935925,0
+10.057259,56.936010,0
+10.057594,56.936526,0
+10.057292,56.936602,0
+10.057507,56.936916,0
+</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Folder>
+        <name>Coordinate points</name>
+        <visibility>0</visibility>
+        <Placemark>
+          <name>H1</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.057507,56.936916,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>H2</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.057090,56.937178,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>H3</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.056989,56.936734,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>H4</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.057120,56.936692,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>H5</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.056655,56.935886,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>H6</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.057647,56.935672,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>H7</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.059874,56.936118,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>H8</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.059202,56.936193,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>H9</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.057717,56.935925,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>H10</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.057259,56.936010,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>H11</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.057594,56.936526,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>H12</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.057292,56.936602,0</coordinates>
+          </Point>
+        </Placemark>
+      </Folder>
+    </Folder>
+    <Folder>
+      <name>Parking – Hydrema 912FS</name>
+      <Placemark>
+        <name>Parking – Hydrema 912FS</name>
+        <styleUrl>#zone-P</styleUrl>
+        <Polygon>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+10.056655,56.935886,0
+10.056484,56.935605,0
+10.057095,56.935518,0
+10.057248,56.935750,0
+10.056655,56.935886,0
+</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Folder>
+        <name>Coordinate points</name>
+        <visibility>0</visibility>
+        <Placemark>
+          <name>P1</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.056655,56.935886,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>P2</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.056484,56.935605,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>P3</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.057095,56.935518,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>P4</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.057248,56.935750,0</coordinates>
+          </Point>
+        </Placemark>
+      </Folder>
+    </Folder>
+    <Folder>
+      <name>Dumping – Hydrema 912FS</name>
+      <Placemark>
+        <name>Dumping – Hydrema 912FS</name>
+        <styleUrl>#zone-D</styleUrl>
+        <Polygon>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+10.061276,56.936005,0
+10.061130,56.936699,0
+10.060101,56.936638,0
+10.060029,56.936415,0
+10.059874,56.936118,0
+10.061276,56.936005,0
+</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Folder>
+        <name>Coordinate points</name>
+        <visibility>0</visibility>
+        <Placemark>
+          <name>D1</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.061276,56.936005,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>D2</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.061130,56.936699,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>D3</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.060101,56.936638,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>D4</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.060029,56.936415,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>D5</name>
+          <visibility>0</visibility>
+          <Point>
+            <coordinates>10.059874,56.936118,0</coordinates>
+          </Point>
+        </Placemark>
+      </Folder>
+    </Folder>
+  </Document>
+</kml>
